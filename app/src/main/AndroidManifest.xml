@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Quyền truy cập Internet gọi Gemini API -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Quyền sử dụng Microphone cho STT -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Quyền gửi thông báo (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DragonAIStudy">
+
+        <!-- Màn hình khởi chạy chính (SplashActivity) -->
+        <activity
+            android:name=".activity.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.App.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Màn hình Chat chính -->
+        <activity
+            android:name=".activity.MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Màn hình Lobby chính -->
+        <activity
+            android:name=".activity.LobbyActivity"
+            android:exported="false" />
+
+        <!-- Màn hình Meme Gacha -->
+        <activity
+            android:name=".activity.GachaActivity"
+            android:exported="false" />
+
+        <!-- Màn hình Meme Vault -->
+        <activity
+            android:name=".activity.MemeVaultActivity"
+            android:exported="false" />
+
+        <!-- Màn hình Admin -->
+        <activity
+            android:name=".activity.AdminActivity"
+            android:exported="false" />
+
+        <!-- Màn hình Đăng nhập -->
+        <activity
+            android:name=".activity.LoginActivity"
+            android:exported="false" />
+
+        <!-- Màn hình Thiết lập Profile -->
+        <activity
+            android:name=".activity.SetupProfileActivity"
+            android:exported="false" />
+
+        <!-- Màn hình Hồ sơ cá nhân -->
+        <activity
+            android:name=".activity.ProfileActivity"
+            android:exported="false" />
+
+        <!-- Register Activity (Dùng cho tương thích hoặc redirect) -->
+        <activity
+            android:name=".activity.RegisterActivity"
+            android:exported="false" />
+
+        <!-- Các màn hình chức năng phụ -->
+        <activity
+            android:name=".activity.QuizActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.BookmarkActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.HistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.StatisticsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ReviewActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

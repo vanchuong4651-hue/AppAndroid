@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DragonAIStudy" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:windowBackground">@color/bg_deep_blue</item>
+        <item name="android:statusBarColor">@color/bg_deep_blue</item>
+        <item name="android:navigationBarColor">@color/bg_deep_blue</item>
+    </style>
+
+    <style name="Theme.DragonAIStudy" parent="Base.Theme.DragonAIStudy" />
+
+    <!-- Theme cho màn hình Splash để mèo hiện lên tức thì -->
+    <style name="Theme.App.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

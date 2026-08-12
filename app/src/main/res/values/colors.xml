@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- AAA Game Palette -->
+    <color name="bg_deep_blue">#0F172A</color>
+    <color name="bg_dark_slate">#1E293B</color>
+    <color name="accent_gold">#FFC107</color>
+    <color name="portal_purple">#A855F7</color>
+    <color name="portal_blue">#3B82F6</color>
+    <color name="glow_blue">#60A5FA</color>
+    <color name="neon_cyan">#22D3EE</color>
+    <color name="text_white">#F8FAFC</color>
+    <color name="text_slate">#94A3B8</color>
+    <color name="ssr_gold">#FDE047</color>
+    <color name="rare_purple">#C084FC</color>
+</resources>

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <!-- Background Image (Cố định ở giữa, không bao giờ bị xén) -->
+    <!-- BẠN TỰ CHỈNH Ở ĐÂY:
+         - scaleX/Y: Phóng to (1.1, 1.2...)
+         - translationY: Kéo lên (-) hoặc xuống (+)
+    -->
+    <ImageView
+        android:id="@+id/ivLobbyBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bghomememe"
+        android:scaleX="1.5"
+        android:scaleY="1.5"
+        android:translationX="20dp"
+        android:translationY="-20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Header Stats (Nằm đè lên trên BG, né Camera) -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lobbyHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#99000000"
+        android:elevation="10dp"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="40dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/ivUserAvatar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:padding="2dp"
+            android:src="@drawable/ml"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
+            app:strokeColor="@color/glow_blue"
+            app:strokeWidth="1dp" />
+
+        <TextView
+            android:id="@+id/tvUserName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Meme Lord"
+            android:textColor="@color/text_white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@id/layoutTokens"
+            app:layout_constraintStart_toEndOf="@id/ivUserAvatar"
+            app:layout_constraintTop_toTopOf="@id/ivUserAvatar" />
+
+        <LinearLayout
+            android:id="@+id/layoutTokens"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:gravity="center_vertical"
+            app:layout_constraintBottom_toBottomOf="@id/ivUserAvatar"
+            app:layout_constraintStart_toEndOf="@id/ivUserAvatar"
+            app:layout_constraintTop_toBottomOf="@id/tvUserName">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Meme XP: "
+                android:textColor="@color/portal_purple"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvTokenBalance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="100"
+                android:textColor="@color/portal_purple"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginStart="4dp"
+                android:src="@drawable/ic_star"
+                app:tint="@color/portal_purple" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPracticeHeader"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:paddingHorizontal="12dp"
+            android:text="Quiz"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/accent_gold"
+            app:cornerRadius="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Fixed Buttons Container (Cố định dưới đáy để không che Pepe) -->
+    <!-- MẸO CĂN CHỈNH NÚT THỦ CÔNG:
+         1. Kéo cả cụm LÊN/XUỐNG: Chỉnh android:translationY (ví dụ: -30dp là nhích lên)
+         2. Chỉnh khoảng cách so với đáy: android:paddingBottom (ví dụ: 60dp sẽ đẩy cao hơn)
+    -->
+    <LinearLayout
+        android:id="@+id/btnContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingBottom="24dp"
+        android:translationY="-20dp"
+        app:layout_constraintBottom_toTopOf="@id/lobbyFooter">
+
+        <!-- Gia Sư AI Lord -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/btnStudyLab"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@drawable/bg_card_purple_glow"
+            android:padding="8dp">
+
+            <ImageView
+                android:id="@+id/ivChatIcon"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/ml"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvChatTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="MemeLord AI"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/tvChatSubtitle"
+                app:layout_constraintStart_toEndOf="@id/ivChatIcon"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@+id/tvChatSubtitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Hỏi đáp kiến thức, giải bài cùng Meme."
+                android:textColor="@color/text_slate"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/ivArrow1"
+                app:layout_constraintStart_toStartOf="@id/tvChatTitle"
+                app:layout_constraintTop_toBottomOf="@id/tvChatTitle" />
+
+            <ImageView
+                android:id="@+id/ivArrow1"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@android:drawable/ic_media_play"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="#A855F7" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Kho Tri Thức Meme -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/btnMemeVault"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card_gold_glow"
+            android:padding="8dp">
+
+            <ImageView
+                android:id="@+id/ivVaultIcon"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/memevaunew"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvVaultTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Meme Vault"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/tvVaultSubtitle"
+                app:layout_constraintStart_toEndOf="@id/ivVaultIcon"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@+id/tvVaultSubtitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Xem bộ sưu tập meme học tập của bạn."
+                android:textColor="@color/text_slate"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/ivArrow2"
+                app:layout_constraintStart_toStartOf="@id/tvVaultTitle"
+                app:layout_constraintTop_toBottomOf="@id/tvVaultTitle" />
+
+            <ImageView
+                android:id="@+id/ivArrow2"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@android:drawable/ic_media_play"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/accent_gold" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Vòng Quay Tri Thức -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/btnMemeGacha"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card_blue_glow"
+            android:padding="8dp">
+
+            <ImageView
+                android:id="@+id/ivGachaIcon"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/memegachnew"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvGachaTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Vòng Quay Tri Thức"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/tvGachaSubtitle"
+                app:layout_constraintStart_toEndOf="@id/ivGachaIcon"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@+id/tvGachaSubtitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Quay thẻ nhận buff tăng tốc học tập."
+                android:textColor="@color/text_slate"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/ivArrow3"
+                app:layout_constraintStart_toStartOf="@id/tvGachaTitle"
+                app:layout_constraintTop_toBottomOf="@id/tvGachaTitle" />
+
+            <ImageView
+                android:id="@+id/ivArrow3"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@android:drawable/ic_media_play"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/glow_blue" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+
+    <!-- Bottom Footer (Solid Black) -->
+    <View
+        android:id="@+id/lobbyFooter"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:background="@color/black"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

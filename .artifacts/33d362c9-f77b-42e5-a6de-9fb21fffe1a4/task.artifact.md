@@ -1,0 +1,22 @@
+- [x] Identify dead code and style issues using `analyze_file`.
+- [x] Create implementation plan for cleaning code.
+- [x] Clean `DatabaseHelper.java`:
+    - [x] Remove unused `findCachedAnswer`.
+    - [x] Change `saveUser` to `void`.
+    - [x] Use `Objects.equals`.
+- [x] Clean `GeminiService.java`:
+    - [x] Remove unused `modelId` in `systemPrompt`.
+    - [x] Clean up `apiKey` checks.
+    - [x] Convert `if` to `switch` in `friendlyError`.
+- [x] Clean `MainActivity.java`:
+    - [x] Remove unused `Log` import.
+    - [x] Convert lambdas to expression lambdas.
+    - [x] Use `Locale.forLanguageTag`.
+    - [x] Use `ImageDecoder` for `getBitmap`.
+    - [x] Move hardcoded strings to `strings.xml`.
+    - [x] Use `Objects.equals` for mode comparisons.
+- [x] Clean `MemeVaultActivity.java`:
+    - [x] Remove unused `Bitmap` import.
+    - [x] Use `List.sort()`.
+    - [x] Use `Objects.equals` for gift claim state.
+- [x] Verify build with `gradle_build`.

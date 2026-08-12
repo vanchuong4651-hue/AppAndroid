@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#4B5563"
+        android:pathData="M12,2V4M12,20V22M4,12H2M20,12H22M7,7L5.5,5.5M18.5,18.5L17,17M17,7L18.5,5.5M5.5,18.5L7,17M12,2C12,2 12,2 12,2M12,22C12,22 12,22 12,22M2,12C2,12 2,12 2,12M22,12C22,12 22,12 22,12M5.5,5.5C5.5,5.5 5.5,5.5 5.5,5.5M18.5,18.5C18.5,18.5 18.5,18.5 18.5,18.5M18.5,5.5C18.5,5.5 18.5,5.5 18.5,5.5M5.5,18.5C5.5,18.5 5.5,18.5 5.5,18.5"
+        android:strokeColor="#4B5563"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+    <!-- Adding more spokes for 12 total -->
+    <path
+        android:fillColor="#4B5563"
+        android:pathData="M12,2L12,4M12,20L12,22M4,12L2,12M20,12L22,12M7,7L5.5,5.5M18.5,18.5L17,17M17,7L18.5,5.5M5.5,18.5L7,17M12,2C12,2 12,2 12,2M12,22C12,22 12,22 12,22M2,12C2,12 2,12 2,12M22,12C22,12 22,12 22,12M5.5,5.5C5.5,5.5 5.5,5.5 5.5,5.5M18.5,18.5C18.5,18.5 18.5,18.5 18.5,18.5M18.5,5.5C18.5,5.5 18.5,5.5 18.5,5.5M5.5,18.5C5.5,18.5 5.5,18.5 5.5,18.5"
+        android:strokeColor="#4B5563"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:rotation="30"
+        android:pivotX="12"
+        android:pivotY="12"/>
+    <path
+        android:fillColor="#4B5563"
+        android:pathData="M12,2L12,4M12,20L12,22M4,12L2,12M20,12L22,12M7,7L5.5,5.5M18.5,18.5L17,17M17,7L18.5,5.5M5.5,18.5L7,17M12,2C12,2 12,2 12,2M12,22C12,22 12,22 12,22M2,12C2,12 2,12 2,12M22,12C22,12 22,12 22,12M5.5,5.5C5.5,5.5 5.5,5.5 5.5,5.5M18.5,18.5C18.5,18.5 18.5,18.5 18.5,18.5M18.5,5.5C18.5,5.5 18.5,5.5 18.5,5.5M5.5,18.5C5.5,18.5 5.5,18.5 5.5,18.5"
+        android:strokeColor="#4B5563"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:rotation="60"
+        android:pivotX="12"
+        android:pivotY="12"/>
+</vector>

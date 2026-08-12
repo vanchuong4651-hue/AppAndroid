@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MemeLord AI</string>
+    <string name="meme_xp">Meme XP</string>
+    <string name="knowledge_gems">Điểm Tri Thức</string>
+    <string name="default_user_name">Người học</string>
+    <string name="ai_mentor_name">MemeLord AI</string>
+    <string name="quiz_complete_reward">Chúc mừng! Bạn nhận được 5 Meme XP 💎</string>
+    <string name="action_summarize_prompt">Tóm tắt nội dung bài học này giúp mình.</string>
+    <string name="action_explain_prompt">Giải thích lại phần kiến thức vừa rồi một cách dễ hiểu hơn.</string>
+    <string name="action_more_examples_prompt">Cho mình thêm một số ví dụ hoặc bài tập khác.</string>
+    <string name="btn_change">THAY ĐỔI</string>
+</resources>

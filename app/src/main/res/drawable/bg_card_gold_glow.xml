@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer Glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#33FFC107"
+                android:endColor="#00FFC107" />
+        </shape>
+    </item>
+    <!-- Border -->
+    <item android:left="2dp" android:right="2dp" android:top="2dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <stroke android:width="2dp" android:color="#FFC107" />
+            <solid android:color="#1A0F172A" />
+        </shape>
+    </item>
+</layer-list>

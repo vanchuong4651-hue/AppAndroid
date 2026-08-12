@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "592922612039",
+    "project_id": "dragonaistudy",
+    "storage_bucket": "dragonaistudy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:592922612039:android:02adddb86540234e597c62",
+        "android_client_info": {
+          "package_name": "com.chuong.dragonaistudy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "592922612039-3uhseik0idj7quq9ros7706udnul1jli.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chuong.dragonaistudy",
+            "certificate_hash": "cf7c1a146cdb0901dfee8d431069aec2da0acdd9"
+          }
+        },
+        {
+          "client_id": "592922612039-1hrke7t53kheopllej4195sigfv1jk8n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEmbpAgaWuvCbGjBNTw-rmW09ZKr7HsbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "592922612039-1hrke7t53kheopllej4195sigfv1jk8n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
